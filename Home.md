@@ -11,7 +11,7 @@ reconstruction from single image.
 We have prepared for you two video tutorials:
 https://youtu.be/ANF_ZWEaMFg and 
 https://youtu.be/bdK3Ef2_KI8
-And NormalMAPP have also build in tutorial, just click Help -> Tutorial!
+and NormalMAPP have also build in tutorial, just click Help -> Tutorial!
 
 ## How to get NormalMAPP 
 Just go to the build folder, download NormalMAPP.zip and follow instructions in README.txt file inside the zip file.
