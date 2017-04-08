@@ -7,6 +7,12 @@ normal map for you!
 NormalMAPP is using one of the newest algorithm for surface reconstruction called Interactive normal
 reconstruction from single image.
 
+## How to use it?
+We have prepared for you two video tutorials:
+https://youtu.be/ANF_ZWEaMFg
+https://youtu.be/bdK3Ef2_KI8
+And NormalMAPP have also build in tutorial, just click Help -> Tutorial!
+
 ## How to get NormalMAPP 
 Just go to the build folder, download NormalMAPP.zip and follow instructions in README.txt file inside the zip file.
 
